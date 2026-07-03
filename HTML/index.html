@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sistem Layanan Mahasiswa</title>
+        <link rel="stylesheet" href="../CSS/style.css">
+        
+    </head>
+    <body>
+
+        <header>
+            <h1>Sistem Layanan Mahasiswa</h1>
+        </header>
+
+        <div class="container">
+            <h2>Form Input Data</h2>
+            <form id="formData">
+            <div class="input-group">
+            <label>Nama</label>
+            <input type="text" id="nama" required>
+        </div>
+
+        <div class="input-group">
+            <label>NIM</label>
+            <input type="text" id="nim" required>
+        </div>
+
+        <div class="input-group">
+            <label>Jenis Layanan</label>
+            <select id="layanan">
+                <option value="">-- Pilih Layanan --</option>
+                <option>Akademik</option>
+                <option>Keuangan</option>
+                <option>Perpustakaan</option>
+                <option>Laboratorium</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Keterangan</label>
+            <textarea id="keterangan" rows="4"></textarea>
+        </div>
+            <button>Simpan Data</button>
+            </form>
+            <a href="table.html" class="btn">Lihat Data</a>
+        </div>
+        <script src="../JS/script.js"></script>
+
+    </body>
+</html>
